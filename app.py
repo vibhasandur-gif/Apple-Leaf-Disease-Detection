@@ -170,7 +170,7 @@ elif page == "Detect Disease":
                 st.subheader("🌿 Detection Result")
 
                 st.write(
-                    f"**Predicted Condition: {disease_name}***
+                    f"**Predicted Condition: {disease_name}**"
                 )
 
                 st.metric(

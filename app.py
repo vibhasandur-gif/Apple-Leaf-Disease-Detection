@@ -144,7 +144,7 @@ elif page == "Detect Disease":
 
                     image_array = np.array(
                         resized_image
-                    ).astype("float32")
+                    ).astype("float32") / 255.0
 
                     image_array = np.expand_dims(
                         image_array, axis=0

@@ -138,7 +138,8 @@ elif page == "Detect Disease":
                     target_width = model.input_shape[2]
 
                     resized_image = image.resize(
-                        (target_width, target_height)
+                    (target_width, target_height),
+                    Image.Resampling.BILINEAR
                     )
 
                     image_array = np.array(
@@ -251,7 +252,7 @@ elif page == "About Project":
 
     1. Apple Brown Spot
     2. Apple Normal
-    3. Apple Black Spot
+    3. Apple black Spot
 
     ### Working Process
 

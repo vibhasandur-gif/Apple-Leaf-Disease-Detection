@@ -139,7 +139,7 @@ elif page == "Detect Disease":
 
                     resized_image = image.resize(
                     (target_width, target_height),
-                    Image.Resampling.BILINEAR
+                    Image.Resampling.NEAREST
                     )
 
                     image_array = np.array(
